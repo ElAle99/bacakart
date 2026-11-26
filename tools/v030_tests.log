@@ -1,0 +1,40 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS: podium thresholds, atomic save, reload and cup persistence
+GEOMETRY 1: 1637.90 m; 26 gates; gaps 3.50–3.50 m; crossings 0; nonlocal clearance 36.77 m
+SIMULATION 1 99s laps=[2, 2, 2, 2, 2, 2] checkpoints=[7, 10, 8, 9, 10, 11]
+SIMULATION 1 199s laps=[3, 3, 3, 3, 3, 3] checkpoints=[17, 20, 18, 19, 20, 22]
+RACER 1 KAI: laps=4; offroad=0.000%; max lateral=2.92 m; jumps=0
+RACER 1 LILA: laps=4; offroad=0.000%; max lateral=7.31 m; jumps=0
+RACER 1 TUKO: laps=4; offroad=0.000%; max lateral=7.25 m; jumps=0
+RACER 1 BUBI: laps=4; offroad=0.000%; max lateral=7.25 m; jumps=0
+RACER 1 NEREA: laps=4; offroad=0.000%; max lateral=7.25 m; jumps=0
+RACER 1 ROKO: laps=4; offroad=0.000%; max lateral=7.27 m; jumps=0
+RACE 1: all six finished=true; 229.68 simulated seconds
+PASS 1: anti-teleport, ordered gates, recovery, controls, drift, five powers and pickups
+GEOMETRY 2: 2113.46 m; 33 gates; gaps 3.34–3.50 m; crossings 0; nonlocal clearance 19.93 m
+SIMULATION 2 99s laps=[2, 1, 2, 2, 1, 2] checkpoints=[1, 32, 3, 3, 33, 2]
+SIMULATION 2 199s laps=[3, 3, 3, 3, 3, 3] checkpoints=[1, 1, 5, 4, 1, 2]
+RACER 2 KAI: laps=4; offroad=0.000%; max lateral=7.46 m; jumps=0
+RACER 2 LILA: laps=4; offroad=0.000%; max lateral=5.18 m; jumps=0
+RACER 2 TUKO: laps=4; offroad=0.280%; max lateral=7.40 m; jumps=0
+RACER 2 BUBI: laps=4; offroad=0.000%; max lateral=3.72 m; jumps=0
+RACER 2 NEREA: laps=4; offroad=0.182%; max lateral=7.37 m; jumps=0
+RACER 2 ROKO: laps=4; offroad=0.549%; max lateral=7.49 m; jumps=0
+RACE 2: all six finished=true; 299.23 simulated seconds
+PASS 2: anti-teleport, ordered gates, recovery, controls, drift, five powers and pickups
+GEOMETRY 3: 2466.15 m; 38 gates; gaps 3.35–3.57 m; crossings 0; nonlocal clearance 17.13 m
+SIMULATION 3 99s laps=[1, 1, 2, 2, 1, 1] checkpoints=[38, 37, 2, 3, 37, 37]
+SIMULATION 3 199s laps=[2, 2, 3, 3, 2, 2] checkpoints=[37, 36, 4, 4, 38, 37]
+SIMULATION 3 299s laps=[3, 3, 4, 4, 4, 3] checkpoints=[37, 35, 1, 1, 1, 35]
+RACER 3 KAI: laps=4; offroad=0.000%; max lateral=7.47 m; jumps=6
+RACER 3 LILA: laps=4; offroad=0.565%; max lateral=7.32 m; jumps=6
+RACER 3 TUKO: laps=4; offroad=0.717%; max lateral=7.49 m; jumps=6
+RACER 3 BUBI: laps=4; offroad=0.000%; max lateral=7.40 m; jumps=6
+RACER 3 NEREA: laps=4; offroad=0.573%; max lateral=7.42 m; jumps=6
+RACER 3 ROKO: laps=4; offroad=0.709%; max lateral=7.48 m; jumps=6
+RACE 3: all six finished=true; 309.63 simulated seconds
+PASS 3: anti-teleport, ordered gates, recovery, controls, drift, five powers and pickups
+FAILURES: 0

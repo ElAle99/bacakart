@@ -1,0 +1,1 @@
+MARKET JUNCTION: 108 emitted triangles; 0 geometric overlaps >0.001 m2; 0.000000 m2 overlap area; 0 missing surface samples across 12 m alternative

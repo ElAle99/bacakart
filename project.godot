@@ -1,0 +1,26 @@
+config_version=5
+
+[application]
+config/name="BacaKart Mágico"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+config/description="Carreras mágicas junto a la laguna de Bacalar"
+config/version="0.4.0"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+environment/defaults/default_clear_color=Color(0.42,0.78,0.92,1)
+anti_aliasing/quality/msaa_3d=1
+textures/default_filters/anisotropic_filtering_level=2
+lights_and_shadows/directional_shadow/size=2048
+environment/ssao/half_size=true
+

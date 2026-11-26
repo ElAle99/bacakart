@@ -1,0 +1,4 @@
+COURSE 1: actual left/right road edges checked, 0 intersections; minimum 14 m, maximum 16 m; length 1637.898 m
+COURSE 2: actual left/right road edges checked, 0 intersections; minimum 14 m, maximum 16 m; length 2151.528 m
+COURSE 3: actual left/right road edges checked, 0 intersections; minimum 14 m, maximum 16 m; length 2499.821 m
+FAILURES: 0

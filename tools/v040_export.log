@@ -1,0 +1,88 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+ERROR: Cannot create file 'C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res'.
+   at: save (core/io/resource_format_binary.cpp:2117)
+ERROR: Cannot save editor help cache (C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res).
+   at: _gen_doc_thread (editor/doc/editor_help.cpp:3071)
+ERROR: Could not create ObjectDB Snapshots directory: user://
+   at: _get_and_create_snapshot_storage_dir (modules/objectdb_profiler/editor/objectdb_profiler_panel.cpp:162)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] savepack | Started Empaquetando (102 steps)
+[   1% ] savepack | Almacenando Archivo: res://.godot/imported/01_KAI_Aventurero_Naranja.glb-b810b3af16a6138449a19dee914a88f0.scn
+[   1% ] savepack | Almacenando Archivo: res://assets/veiculos/models/01_KAI_Aventurero_Naranja.glb.import
+[   4% ] savepack | Almacenando Archivo: res://.godot/imported/02_LILA_Nebulosa_Violeta.glb-d5ce435afc5dfe8458703bfb7a86ad8a.scn
+[   4% ] savepack | Almacenando Archivo: res://assets/veiculos/models/02_LILA_Nebulosa_Violeta.glb.import
+[   7% ] savepack | Almacenando Archivo: res://.godot/imported/03_TUKO_Turquesa_Tropical.glb-24c9f0c2e859e7d668b90dbdb07154a0.scn
+[   7% ] savepack | Almacenando Archivo: res://assets/veiculos/models/03_TUKO_Turquesa_Tropical.glb.import
+[  10% ] savepack | Almacenando Archivo: res://.godot/imported/04_BUBI_Inventor_Amarillo.glb-724ccb9f7ffac648e20088e5addd4ff8.scn
+[  10% ] savepack | Almacenando Archivo: res://assets/veiculos/models/04_BUBI_Inventor_Amarillo.glb.import
+[  13% ] savepack | Almacenando Archivo: res://.godot/imported/05_NEREA_Ola_Celeste.glb-29b5d1350af40cf31bb42416a4b796eb.scn
+[  13% ] savepack | Almacenando Archivo: res://assets/veiculos/models/05_NEREA_Ola_Celeste.glb.import
+[  17% ] savepack | Almacenando Archivo: res://.godot/imported/06_ROKO_Rojo_Guerrero.glb-a3483f03c464aadd38b89da5ee55715d.scn
+[  17% ] savepack | Almacenando Archivo: res://assets/veiculos/models/06_ROKO_Rojo_Guerrero.glb.import
+[  20% ] savepack | Almacenando Archivo: res://scripts/art.gdc
+[  23% ] savepack | Almacenando Archivo: res://scripts/career_interface.gdc
+[  26% ] savepack | Almacenando Archivo: res://scripts/career_progress.gdc
+[  30% ] savepack | Almacenando Archivo: res://scripts/course_catalog.gdc
+[  33% ] savepack | Almacenando Archivo: res://scripts/course_scenery.gdc
+[  35% ] savepack | Almacenando Archivo: res://scripts/kart.gdc
+[  38% ] savepack | Almacenando Archivo: res://scripts/magic_effects.gdc
+[  41% ] savepack | Almacenando Archivo: res://scripts/courses/town_course.gdc
+[  45% ] savepack | Almacenando Archivo: res://scripts/race_interface.gdc
+[  48% ] savepack | Almacenando Archivo: res://scripts/scenery.gdc
+[  51% ] savepack | Almacenando Archivo: res://scripts/sculpt.gdc
+[  54% ] savepack | Almacenando Archivo: res://scripts/static_batch.gdc
+[  58% ] savepack | Almacenando Archivo: res://scripts/track.gdc
+[  61% ] savepack | Almacenando Archivo: res://scripts/vehicle_visual.gdc
+[  64% ] savepack | Almacenando Archivo: res://shaders/lagoon.gdshader
+[  66% ] savepack | Almacenando Archivo: res://shaders/road.gdshader
+[  69% ] savepack | Almacenando Archivo: res://shaders/sand.gdshader
+[  73% ] savepack | Almacenando Archivo: res://scripts/main.gdc
+[  76% ] savepack | Almacenando Archivo: res://scripts/pilot_model.gdc
+[  79% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-0fa54246728d9b4a411c84239bce29a9-fort.scn
+[  82% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-e043a544d83d2e5f79141e40fba07d9a-lagoon.scn
+[  86% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-e8ee4173bedb5211daf3965b98c8b1e3-town.scn
+[  89% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+[  92% ] savepack | Almacenando Archivo: res://scripts/courses/fort_course.gdc
+[  95% ] savepack | Almacenando Archivo: res://scripts/courses/lagoon_course.gdc
+[  95% ] savepack | Almacenando Archivo: res://scripts/art.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/career_interface.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/career_progress.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/course_catalog.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/course_scenery.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/kart.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/magic_effects.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/courses/town_course.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/race_interface.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/scenery.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/sculpt.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/static_batch.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/track.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/vehicle_visual.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/main.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/pilot_model.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scenes/courses/fort.tscn.remap
+[  95% ] savepack | Almacenando Archivo: res://scenes/courses/lagoon.tscn.remap
+[  95% ] savepack | Almacenando Archivo: res://scenes/courses/town.tscn.remap
+[  95% ] savepack | Almacenando Archivo: res://scenes/main.tscn.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/courses/fort_course.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://scripts/courses/lagoon_course.gd.remap
+[  95% ] savepack | Almacenando Archivo: res://.godot/global_script_class_cache.cfg
+[  95% ] savepack | Almacenando Archivo: res://.godot/uid_cache.bin
+[  95% ] savepack | Almacenando Archivo: res://project.binary
+[ DONE ] savepack
+
+ERROR: Cannot save file 'C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres'.
+   at: save (scene/resources/resource_format_text.cpp:1768)
+ERROR: Error saving editor settings to C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres
+   at: save (editor/settings/editor_settings.cpp:1525)

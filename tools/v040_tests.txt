@@ -1,0 +1,32 @@
+PASS: podium thresholds, atomic save, reload and cup persistence
+WIDTH 1: 14.00–16.00 m; minimum radius 25.18 m; length change 0.00 percent
+GEOMETRY 1: 1637.90 m; 26 gates; gaps 3.50–3.50 m; crossings 0; nonlocal clearance 36.77 m
+RACER 1 KAI: laps=4; offroad=0.000%; max lateral=6.19 m; jumps=0
+RACER 1 LILA: laps=4; offroad=0.000%; max lateral=6.27 m; jumps=0
+RACER 1 TUKO: laps=4; offroad=0.000%; max lateral=6.31 m; jumps=0
+RACER 1 BUBI: laps=4; offroad=0.000%; max lateral=3.91 m; jumps=0
+RACER 1 NEREA: laps=4; offroad=0.000%; max lateral=4.55 m; jumps=0
+RACER 1 ROKO: laps=4; offroad=0.000%; max lateral=4.63 m; jumps=0
+RACE 1: all six finished=true; 230.03 simulated seconds
+PASS 1: anti-teleport, ordered gates, recovery, controls, drift, five powers and pickups
+WIDTH 2: 14.00–16.00 m; minimum radius 14.73 m; length change 1.80 percent
+GEOMETRY 2: 2151.53 m; 34 gates; gaps 3.49–3.50 m; crossings 0; nonlocal clearance 35.41 m
+RACER 2 KAI: laps=4; offroad=0.000%; max lateral=3.97 m; jumps=0
+RACER 2 LILA: laps=4; offroad=0.000%; max lateral=5.82 m; jumps=0
+RACER 2 TUKO: laps=4; offroad=0.000%; max lateral=3.97 m; jumps=0
+RACER 2 BUBI: laps=4; offroad=0.000%; max lateral=3.93 m; jumps=0
+RACER 2 NEREA: laps=4; offroad=0.000%; max lateral=3.40 m; jumps=0
+RACER 2 ROKO: laps=4; offroad=0.000%; max lateral=4.40 m; jumps=0
+RACE 2: all six finished=true; 307.15 simulated seconds
+PASS 2: anti-teleport, ordered gates, recovery, controls, drift, five powers and pickups
+WIDTH 3: 14.00–16.00 m; minimum radius 14.76 m; length change 1.37 percent
+GEOMETRY 3: 2499.82 m; 39 gates; gaps 3.49–3.57 m; crossings 0; nonlocal clearance 35.63 m
+RACER 3 KAI: laps=4; offroad=0.000%; max lateral=3.78 m; jumps=6
+RACER 3 LILA: laps=4; offroad=0.000%; max lateral=3.40 m; jumps=6
+RACER 3 TUKO: laps=4; offroad=0.000%; max lateral=5.35 m; jumps=6
+RACER 3 BUBI: laps=4; offroad=0.000%; max lateral=5.04 m; jumps=5
+RACER 3 NEREA: laps=4; offroad=0.000%; max lateral=3.40 m; jumps=5
+RACER 3 ROKO: laps=4; offroad=0.000%; max lateral=3.98 m; jumps=6
+RACE 3: all six finished=true; 322.23 simulated seconds
+PASS 3: anti-teleport, ordered gates, recovery, controls, drift, five powers and pickups
+FAILURES: 0

@@ -1,0 +1,40 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+ERROR: Cannot create file 'C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res'.
+   at: save (core/io/resource_format_binary.cpp:2117)
+ERROR: Cannot save editor help cache (C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res).
+   at: _gen_doc_thread (editor/doc/editor_help.cpp:3071)
+ERROR: Could not open 'user://' directory: 'user://'.
+   at: _get_and_create_snapshot_storage_dir (modules/objectdb_profiler/editor/objectdb_profiler_panel.cpp:157)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] savepack | Started Empaquetando (102 steps)
+[   1% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+[  17% ] savepack | Almacenando Archivo: res://scripts/art.gdc
+[  33% ] savepack | Almacenando Archivo: res://scripts/kart.gdc
+[  50% ] savepack | Almacenando Archivo: res://scripts/main.gdc
+[  66% ] savepack | Almacenando Archivo: res://scripts/track.gdc
+[  82% ] savepack | Almacenando Archivo: res://shaders/lagoon.gdshader
+[  82% ] savepack | Almacenando Archivo: res://scenes/main.tscn.remap
+[  82% ] savepack | Almacenando Archivo: res://scripts/art.gd.remap
+[  82% ] savepack | Almacenando Archivo: res://scripts/kart.gd.remap
+[  82% ] savepack | Almacenando Archivo: res://scripts/main.gd.remap
+[  82% ] savepack | Almacenando Archivo: res://scripts/track.gd.remap
+[  82% ] savepack | Almacenando Archivo: res://.godot/global_script_class_cache.cfg
+[  82% ] savepack | Almacenando Archivo: res://.godot/uid_cache.bin
+[  82% ] savepack | Almacenando Archivo: res://project.binary
+[ DONE ] savepack
+
+ERROR: Cannot save file 'C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres'.
+   at: save (scene/resources/resource_format_text.cpp:1768)
+ERROR: Error saving editor settings to C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres
+   at: save (editor/settings/editor_settings.cpp:1525)

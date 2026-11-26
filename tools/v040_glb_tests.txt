@@ -1,0 +1,7 @@
+KAI: GLB loaded; 46 material surfaces; 4 wheels, 2 steering mounts; tyre clearance 0.0202–0.0342 m
+LILA: GLB loaded; 47 material surfaces; 4 wheels, 2 steering mounts; tyre clearance 0.0202–0.0342 m
+TUKO: GLB loaded; 45 material surfaces; 4 wheels, 2 steering mounts; tyre clearance 0.0202–0.0342 m
+BUBI: GLB loaded; 45 material surfaces; 4 wheels, 2 steering mounts; tyre clearance 0.0202–0.0342 m
+NEREA: GLB loaded; 46 material surfaces; 4 wheels, 2 steering mounts; tyre clearance 0.0202–0.0342 m
+ROKO: GLB loaded; 45 material surfaces; 4 wheels, 2 steering mounts; tyre clearance 0.0202–0.0342 m
+FAILURES: 0

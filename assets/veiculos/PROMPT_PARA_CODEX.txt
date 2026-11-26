@@ -1,0 +1,13 @@
+Abre mi proyecto Godot BacaKart Mágico (versión actual) e integra los seis modelos 3D suministrados en `res://assets/vehicles/`.
+
+IMPORTANTE: los `.glb` son assets del vehículo, no escenas físicas completas ni personajes.
+
+1. Primero identifica la escena actual del kart, sistema de selección y los 6 pilotos. Mantén backups y no reescribas mecánicas.
+2. Asigna 01_KAI_Aventurero_Naranja.glb a Kai, 02_LILA_Nebulosa_Violeta.glb a Lila, 03_TUKO_Turquesa_Tropical.glb a Tuko, 04_BUBI_Inventor_Amarillo.glb a Bubi, 05_NEREA_Ola_Celeste.glb a Nerea, 06_ROKO_Rojo_Guerrero.glb a Roko.
+3. Adjunta cada GLB como visual del coche; oculta la geometría procedural vieja. No sustituyas el cuerpo físico, collider, aceleración, frenado, powers o cámaras.
+4. Orientación: -Z hacia delante, +Y arriba, 1 unidad = 1 m. Ajusta scale/position visual para que las ruedas contacten la pista. Si en el proyecto los karts miran al +Z, gira el nodo visual 180 grados sobre Y.
+5. Anima nodos `Wheel_FL`, `Wheel_FR`, `Wheel_RL`, `Wheel_RR` al rotar sobre X; rota `Steer_FL`/`Steer_FR` sobre Y para dirección frontal.
+6. Coloca el personaje/piloto actual en el asiento; estos GLB no incluyen pilotos.
+7. Integra cada vehículo en el menú, con nombre e imagen/render previo; respeta los niveles y desbloqueos existentes.
+8. Abre cada uno en Godot, inspecciona sombras y materiales. Haz carreras completas para validar, comprueba FPS, y exporta Windows manteniendo el .pck junto al .exe.
+9. Reporta lo que verificaste realmente y lo que quedó pendiente.

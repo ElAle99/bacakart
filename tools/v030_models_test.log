@@ -1,0 +1,9 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS: six pilots, articulated models and menu selection
+PASS: pause freezes vehicle and race timer
+PASS: animated wheel pivots survive batching; shield and boost visible
+PASS: finish celebration and results HUD
+PASS: return to menu and restart retains race lifecycle

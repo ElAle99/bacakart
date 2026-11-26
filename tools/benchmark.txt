@@ -1,0 +1,2 @@
+480 rendered frames, 1280x720, six AI racers. Average 100.2 FPS; mean 9.98 ms; p95 8.77 ms; average draw calls 1922. Renderer: forward_plus
+Short automated sample; not a full-race performance guarantee.

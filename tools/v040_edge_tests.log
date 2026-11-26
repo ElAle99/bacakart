@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+COURSE 1: actual left/right road edges checked, 0 intersections; minimum 14 m, maximum 16 m; length 1637.898 m
+COURSE 2: actual left/right road edges checked, 0 intersections; minimum 14 m, maximum 16 m; length 2151.528 m
+COURSE 3: actual left/right road edges checked, 0 intersections; minimum 14 m, maximum 16 m; length 2499.821 m

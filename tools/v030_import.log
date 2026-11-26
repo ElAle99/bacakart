@@ -1,0 +1,71 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+ERROR: Cannot create file 'C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res'.
+   at: save (core/io/resource_format_binary.cpp:2117)
+ERROR: Cannot save editor help cache (C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res).
+   at: _gen_doc_thread (editor/doc/editor_help.cpp:3071)
+ERROR: Could not create ObjectDB Snapshots directory: user://
+   at: _get_and_create_snapshot_storage_dir (modules/objectdb_profiler/editor/objectdb_profiler_panel.cpp:162)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registrando clases globales... (12 steps)
+[   0% ] update_scripts_classes | 
+[   7% ] update_scripts_classes | 
+[  15% ] update_scripts_classes | 
+[  23% ] update_scripts_classes | CareerInterface
+[  30% ] update_scripts_classes | CareerProgress
+[  38% ] update_scripts_classes | CourseCatalog
+[  46% ] update_scripts_classes | CourseScenery
+[  53% ] update_scripts_classes | MagicKart
+[  61% ] update_scripts_classes | 
+[  69% ] update_scripts_classes | RaceInterface
+[  76% ] update_scripts_classes | StaticBatch
+[  84% ] update_scripts_classes | LagoonTrack
+[ DONE ] update_scripts_classes
+
+[   0% ] _update_scan_actions | Started Escaneando acciones... (2 steps)
+[   0% ] _update_scan_actions | Vista_Carrera.png
+[  33% ] _update_scan_actions | Vista_Menu.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importación de Assets (2 steps)
+[   0% ] reimport | Preparando archivos para reimportarlos...
+[  33% ] reimport | Preparando archivos para reimportarlos...
+[   0% ] reimport | Ejecutando operaciones de pre-reimportación...
+[   0% ] reimport | Vista_Carrera.png
+[  33% ] reimport | Vista_Menu.png
+[  66% ] reimport | Finalizando la importación de recursos...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importación de Assets (2 steps)
+[   0% ] reimport | Ejecutando operaciones post-reimportación...
+[ DONE ] reimport
+
+[   0% ] loading_editor_layout | Started Cargando editor (5 steps)
+[   0% ] loading_editor_layout | Cargando diseño del editor...
+[  16% ] loading_editor_layout | Cargando docks...
+[ DONE ] loading_editor_layout
+
+SCRIPT ERROR: Parse Error: Cannot infer the type of "q" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/track.gd:255)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "a" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/track.gd:261)
+SCRIPT ERROR: Parse Error: Cannot infer the type of "b" variable because the value doesn't have a set type.
+   at: GDScript::reload (res://scripts/track.gd:263)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+   at: GDScript::reload (res://scripts/main.gd:0)
+ERROR: Failed to load script "res://scripts/main.gd" with error "Parse error".
+   at: load (modules/gdscript/gdscript_resource_format.cpp:46)
+ERROR: Cannot save file 'C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres'.
+   at: save (scene/resources/resource_format_text.cpp:1768)
+ERROR: Error saving editor settings to C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres
+   at: save (editor/settings/editor_settings.cpp:1525)

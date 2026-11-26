@@ -1,0 +1,6 @@
+.godot/
+/build/*
+!/build/BacaKart_Magico_0.4.0_Windows.zip
+backups/
+*.tmp
+/tools/windows_release_x86_64.exe

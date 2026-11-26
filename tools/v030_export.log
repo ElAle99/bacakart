@@ -1,0 +1,110 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+ERROR: Cannot create file 'C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res'.
+   at: save (core/io/resource_format_binary.cpp:2117)
+ERROR: Cannot save editor help cache (C:/Users/Eliel Alegria/AppData/Local/Godot/editor_doc_cache-4.7.res).
+   at: _gen_doc_thread (editor/doc/editor_help.cpp:3071)
+ERROR: Could not create ObjectDB Snapshots directory: user://
+   at: _get_and_create_snapshot_storage_dir (modules/objectdb_profiler/editor/objectdb_profiler_panel.cpp:162)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] _update_scan_actions | Started Escaneando acciones... (8 steps)
+[   0% ] _update_scan_actions | v030_carrera_1.png
+[  11% ] _update_scan_actions | v030_carrera_2.png
+[  22% ] _update_scan_actions | v030_carrera_3.png
+[  33% ] _update_scan_actions | v030_circuito_1.png
+[  44% ] _update_scan_actions | v030_circuito_2.png
+[  55% ] _update_scan_actions | v030_circuito_3.png
+[  66% ] _update_scan_actions | v030_copa.png
+[  77% ] _update_scan_actions | v030_seleccion.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importación de Assets (8 steps)
+[   0% ] reimport | Preparando archivos para reimportarlos...
+[  11% ] reimport | Preparando archivos para reimportarlos...
+[  22% ] reimport | Preparando archivos para reimportarlos...
+[  33% ] reimport | Preparando archivos para reimportarlos...
+[  44% ] reimport | Preparando archivos para reimportarlos...
+[  55% ] reimport | Preparando archivos para reimportarlos...
+[  66% ] reimport | Preparando archivos para reimportarlos...
+[  77% ] reimport | Preparando archivos para reimportarlos...
+[   0% ] reimport | Ejecutando operaciones de pre-reimportación...
+[   0% ] reimport | v030_carrera_1.png
+[  11% ] reimport | v030_carrera_2.png
+[  22% ] reimport | v030_carrera_3.png
+[  33% ] reimport | v030_circuito_1.png
+[  44% ] reimport | v030_circuito_2.png
+[  55% ] reimport | v030_circuito_3.png
+[  66% ] reimport | v030_copa.png
+[  77% ] reimport | v030_seleccion.png
+[  88% ] reimport | Finalizando la importación de recursos...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importación de Assets (8 steps)
+[   0% ] reimport | Ejecutando operaciones post-reimportación...
+[ DONE ] reimport
+
+[   0% ] savepack | Started Empaquetando (102 steps)
+[   1% ] savepack | Almacenando Archivo: res://shaders/road.gdshader
+[   5% ] savepack | Almacenando Archivo: res://shaders/sand.gdshader
+[   9% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-0fa54246728d9b4a411c84239bce29a9-fort.scn
+[  13% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-e043a544d83d2e5f79141e40fba07d9a-lagoon.scn
+[  17% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-e8ee4173bedb5211daf3965b98c8b1e3-town.scn
+[  21% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+[  26% ] savepack | Almacenando Archivo: res://scripts/courses/fort_course.gdc
+[  30% ] savepack | Almacenando Archivo: res://scripts/courses/lagoon_course.gdc
+[  33% ] savepack | Almacenando Archivo: res://scripts/courses/town_course.gdc
+[  37% ] savepack | Almacenando Archivo: res://scripts/art.gdc
+[  41% ] savepack | Almacenando Archivo: res://scripts/career_interface.gdc
+[  45% ] savepack | Almacenando Archivo: res://scripts/career_progress.gdc
+[  50% ] savepack | Almacenando Archivo: res://scripts/course_catalog.gdc
+[  54% ] savepack | Almacenando Archivo: res://scripts/course_scenery.gdc
+[  58% ] savepack | Almacenando Archivo: res://scripts/kart.gdc
+[  62% ] savepack | Almacenando Archivo: res://scripts/magic_effects.gdc
+[  66% ] savepack | Almacenando Archivo: res://scripts/main.gdc
+[  69% ] savepack | Almacenando Archivo: res://scripts/pilot_model.gdc
+[  74% ] savepack | Almacenando Archivo: res://scripts/race_interface.gdc
+[  78% ] savepack | Almacenando Archivo: res://scripts/scenery.gdc
+[  82% ] savepack | Almacenando Archivo: res://scripts/sculpt.gdc
+[  86% ] savepack | Almacenando Archivo: res://scripts/static_batch.gdc
+[  90% ] savepack | Almacenando Archivo: res://scripts/track.gdc
+[  94% ] savepack | Almacenando Archivo: res://shaders/lagoon.gdshader
+[  94% ] savepack | Almacenando Archivo: res://scenes/courses/fort.tscn.remap
+[  94% ] savepack | Almacenando Archivo: res://scenes/courses/lagoon.tscn.remap
+[  94% ] savepack | Almacenando Archivo: res://scenes/courses/town.tscn.remap
+[  94% ] savepack | Almacenando Archivo: res://scenes/main.tscn.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/courses/fort_course.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/courses/lagoon_course.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/courses/town_course.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/art.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/career_interface.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/career_progress.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/course_catalog.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/course_scenery.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/kart.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/magic_effects.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/main.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/pilot_model.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/race_interface.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/scenery.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/sculpt.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/static_batch.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://scripts/track.gd.remap
+[  94% ] savepack | Almacenando Archivo: res://.godot/global_script_class_cache.cfg
+[  94% ] savepack | Almacenando Archivo: res://.godot/uid_cache.bin
+[  94% ] savepack | Almacenando Archivo: res://project.binary
+[ DONE ] savepack
+
+ERROR: Cannot save file 'C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres'.
+   at: save (scene/resources/resource_format_text.cpp:1768)
+ERROR: Error saving editor settings to C:/Users/Eliel Alegria/AppData/Roaming/Godot/editor_settings-4.7.tres
+   at: save (editor/settings/editor_settings.cpp:1525)

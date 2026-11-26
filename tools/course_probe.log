@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+COURSE 0: Vuelta al Fuerte de San Felipe length=1637.89797639847 samples=468 gates=26
+COURSE 1: Gran Premio de San Joaquín length=2113.46007347107 samples=604 gates=33
+COURSE 2: Muelle Mágico de la Laguna length=2466.1451151371 samples=705 gates=38

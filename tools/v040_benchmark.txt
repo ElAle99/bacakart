@@ -1,0 +1,4 @@
+1 Vuelta al Fuerte de San Felipe: 121.0 FPS mean; 25.89 ms p95; 2586 draw calls; 360 rendered frames, 1280x720 Forward+ RTX 3050 Laptop
+2 Gran Premio de San Joaquín: 145.0 FPS mean; 10.21 ms p95; 2755 draw calls; 360 rendered frames, 1280x720 Forward+ RTX 3050 Laptop
+3 Muelle Mágico de la Laguna: 104.9 FPS mean; 25.21 ms p95; 2428 draw calls; 360 rendered frames, 1280x720 Forward+ RTX 3050 Laptop
+Short samples at the beginning of each course, not a sustained full-race guarantee.

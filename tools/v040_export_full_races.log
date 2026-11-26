@@ -1,0 +1,11 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS EXPORTED COURSE 1 length=1637.89797639847 progress=4913.64207727504 speed=19.1120648422837 jumps=0
+PASS EXPORTED GLB: ["KAI:4 wheels", "LILA:4 wheels", "TUKO:4 wheels", "BUBI:4 wheels", "NEREA:4 wheels", "ROKO:4 wheels"]
+PASS EXPORTED FULL RACE 1 laps=[4, 4, 4, 4, 4, 4] simulated_seconds=228.783333333408
+PASS EXPORTED COURSE 2 length=2151.52750182152 progress=6454.53538057995 speed=26.1931311929133 jumps=0
+PASS EXPORTED GLB: ["KAI:4 wheels", "LILA:4 wheels", "TUKO:4 wheels", "BUBI:4 wheels", "NEREA:4 wheels", "ROKO:4 wheels"]
+PASS EXPORTED FULL RACE 2 laps=[4, 4, 4, 4, 4, 4] simulated_seconds=318.433333333372
+PASS EXPORTED COURSE 3 length=2499.82109022141 progress=7499.40359951407 speed=26.9490032308549 jumps=6
+PASS EXPORTED GLB: ["KAI:4 wheels", "LILA:4 wheels", "TUKO:4 wheels", "BUBI:4 wheels", "NEREA:4 wheels", "ROKO:4 wheels"]
+PASS EXPORTED FULL RACE 3 laps=[4, 4, 4, 4, 4, 4] simulated_seconds=316.683333333374

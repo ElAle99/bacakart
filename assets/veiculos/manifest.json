@@ -1,0 +1,185 @@
+{
+  "engine": "Godot 4.x",
+  "model_type": "GLB glTF 2.0",
+  "forward": "-Z",
+  "up": "+Y",
+  "unit": "metre",
+  "scale": "1.0",
+  "note": "Artistic procedural approximations of supplied image references, not exact 3D scans. Vehicles only, no driver meshes.",
+  "models": [
+    {
+      "name": "KAI — Kart aventurero naranja",
+      "style": "kai",
+      "primary_color": "#ff893d",
+      "secondary_color": "#bc552f",
+      "accent_color": "#ffc66c",
+      "file": "01_KAI_Aventurero_Naranja.glb",
+      "bytes": 511152,
+      "meshes": 46,
+      "triangles": 37310,
+      "bounds_m": [
+        [
+          -1.192,
+          -0.057,
+          -1.758
+        ],
+        [
+          1.192,
+          1.908,
+          1.774
+        ]
+      ],
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    },
+    {
+      "name": "LILA — Kart mágico violeta",
+      "style": "lila",
+      "primary_color": "#8c4bdd",
+      "secondary_color": "#5e2eb3",
+      "accent_color": "#ca80ff",
+      "file": "02_LILA_Nebulosa_Violeta.glb",
+      "bytes": 646332,
+      "meshes": 47,
+      "triangles": 44678,
+      "bounds_m": [
+        [
+          -1.192,
+          -0.057,
+          -1.758
+        ],
+        [
+          1.192,
+          1.908,
+          1.823
+        ]
+      ],
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    },
+    {
+      "name": "TUKO — Kart tropical turquesa",
+      "style": "tuko",
+      "primary_color": "#24d0d0",
+      "secondary_color": "#178f8f",
+      "accent_color": "#a3f85b",
+      "file": "03_TUKO_Turquesa_Tropical.glb",
+      "bytes": 594572,
+      "meshes": 45,
+      "triangles": 41942,
+      "bounds_m": [
+        [
+          -1.192,
+          -0.057,
+          -1.758
+        ],
+        [
+          1.192,
+          1.984,
+          1.774
+        ]
+      ],
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    },
+    {
+      "name": "BUBI — Kart inventor amarillo",
+      "style": "bubi",
+      "primary_color": "#ffca3b",
+      "secondary_color": "#a97620",
+      "accent_color": "#ffe47a",
+      "file": "04_BUBI_Inventor_Amarillo.glb",
+      "bytes": 549544,
+      "meshes": 45,
+      "triangles": 39442,
+      "bounds_m": [
+        [
+          -1.192,
+          -0.057,
+          -1.758
+        ],
+        [
+          1.192,
+          1.908,
+          1.774
+        ]
+      ],
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    },
+    {
+      "name": "NEREA — Kart acuático celeste",
+      "style": "nerea",
+      "primary_color": "#2bc7ee",
+      "secondary_color": "#186daf",
+      "accent_color": "#6cfaff",
+      "file": "05_NEREA_Ola_Celeste.glb",
+      "bytes": 551664,
+      "meshes": 46,
+      "triangles": 40018,
+      "bounds_m": [
+        [
+          -1.192,
+          -0.057,
+          -1.758
+        ],
+        [
+          1.192,
+          1.908,
+          1.774
+        ]
+      ],
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    },
+    {
+      "name": "ROKO — Kart guerrero rojo",
+      "style": "roko",
+      "primary_color": "#e54c37",
+      "secondary_color": "#8b2c31",
+      "accent_color": "#ffac60",
+      "file": "06_ROKO_Rojo_Guerrero.glb",
+      "bytes": 522756,
+      "meshes": 45,
+      "triangles": 38006,
+      "bounds_m": [
+        [
+          -1.192,
+          -0.057,
+          -1.792
+        ],
+        [
+          1.192,
+          1.908,
+          1.774
+        ]
+      ],
+      "wheel_nodes": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ]
+    }
+  ]
+}

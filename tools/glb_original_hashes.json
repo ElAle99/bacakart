@@ -1,0 +1,32 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "DA4F6C327B31FA591E697BB757117C61A4500E5BB73288855B6FAC3CE4CE1619",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\juego 3d eliel bacakart\\assets\\veiculos\\models\\01_KAI_Aventurero_Naranja.glb"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "153D5ACF49F67AA6427656DCFAAB31EAE081723B3918B7BBB6AD206520B0EFFB",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\juego 3d eliel bacakart\\assets\\veiculos\\models\\02_LILA_Nebulosa_Violeta.glb"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "B8115D803A848B539D1B435CA0AB60812FB4E51A2CC25DDA7BF044A4AAA1A266",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\juego 3d eliel bacakart\\assets\\veiculos\\models\\03_TUKO_Turquesa_Tropical.glb"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "1A8BF4429184CACFF31592532668807D40E69E6202854A4B9A13299CA8574F5F",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\juego 3d eliel bacakart\\assets\\veiculos\\models\\04_BUBI_Inventor_Amarillo.glb"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "A5E5F00D5686BBDD42A8151C369B9A0408E5011E4CE63D68515BF3061BBF113A",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\juego 3d eliel bacakart\\assets\\veiculos\\models\\05_NEREA_Ola_Celeste.glb"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "2C04B997595FC1C9AA566E518806927E3929AD1FE9CA645DCE1510B43F183703",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\juego 3d eliel bacakart\\assets\\veiculos\\models\\06_ROKO_Rojo_Guerrero.glb"
+    }
+]
